@@ -14,4 +14,12 @@ Les données collectées sont :
 - Les services proposés
 
 ### Traitement des données
-Chaque données seront comparés 
+L'objectif va être de traiter les données de façon à ce que l'on puisse comparé les meilleurs stations en France mais encore les départements / régions où les carburants sont les moins chère.
+
+## Cahier des charges
+### Fonctionnalitées
+|----- | Fonctionnelle | En développement | A créer |
+|-|-|-|-|
+| Placement de la station sur une carte | | x | |
+| Affichage des carburants | | | x |
+| Affichage du prix des carburants | | | x |
