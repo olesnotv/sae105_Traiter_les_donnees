@@ -1,4 +1,4 @@
-# SAE 1.05 - Programmation
+# stationMetric
 **Analyse de la répartition des stations services en France et de leurs caractéristiques types** 
 ## Objectif 
 Notre objectif est de classer les stations essences en fonctions de différents critères tel que les prix proposés, leur position ou encore leur disponibilité (heure d'ouverture et si service 24h/7j)
